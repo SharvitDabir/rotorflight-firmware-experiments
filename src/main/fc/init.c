@@ -102,6 +102,9 @@
 #include "flight/servos.h"
 #include "flight/governor.h"
 #include "flight/rpm_filter.h"
+//LEVA(sd): position hold mode 
+#include "flight/pos_hold.h"
+
 
 #include "io/asyncfatfs/asyncfatfs.h"
 #include "io/beeper.h"
@@ -974,6 +977,11 @@ void init(void)
 #ifdef USE_MOTOR
     motorPostInit();
     motorEnable();
+#endif
+
+//Leva:
+#ifdef USE_POSHOLD
+    posHoldInit();
 #endif
 
     // On H7/G4 allocate SPI DMA streams after motor timers as SPI DMA allocate will always be possible

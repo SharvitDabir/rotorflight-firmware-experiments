@@ -40,6 +40,8 @@ typedef enum {
     BOXALTHOLD,
     BOXRESCUE,
     BOXGPSRESCUE,
+    //LEVA(sd): position hold mode
+    BOXPOSHOLD,
     BOXFAILSAFE,
 
     BOXID_FLIGHTMODE_LAST = BOXFAILSAFE,

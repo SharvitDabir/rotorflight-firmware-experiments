@@ -27,5 +27,15 @@
 
 void levelingInit(const pidProfile_t *pidProfile);
 
+/**
+* @brief (ONLY for ANGLE Mode) multiplies the angle-error with "Proportional gain" to complete the Attitude-loop
+*/
 float angleModeApply(int axis, float pidSetpoint);
+
 float horizonModeApply(int axis, float pidSetpoint);
+
+//// Functions defined directly in leveling.c
+/**
+* @brief calculate the attitude-error by mapping RC stick deflection to attitude (roll-pitch) setpoint.  
+* calcLevelErrorAngle()
+*/
